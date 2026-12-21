@@ -7,7 +7,9 @@ Sejam Bem vindos ao meu Github 💻
 
 ![Saldanhaa253 GitHub stats](https://github-readme-stats.vercel.app/api?username=Saldanhaa253&show_icons=true&theme=highcontrast)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Saldanhaa253&layout=compact&langs_count=10)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Saldanhaa253&layout=compact&langs_count=20&cache_seconds=1)](https://github.com/anuraghazra/github-readme-stats)
+
 
 
 ## Formações Profissionais
